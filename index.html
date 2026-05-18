@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Go Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <canvas id="board" width="760" height="760"></canvas>
+
+    <div class="panel">
+      <h1>GO GAME</h1>
+
+      <div class="card turn-indicator" id="turnText">
+        Black Turn
+      </div>
+
+      <div class="card score">
+        <span>⚫ Black: <b id="blackScore">0</b></span>
+        <span>⚪ White: <b id="whiteScore">0</b></span>
+      </div>
+
+      <button id="passBtn">Pass Turn</button>
+      <button id="resetBtn">Restart Game</button>
+
+      <div class="card">
+        <h3>Move Log</h3>
+        <div class="log" id="log"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
